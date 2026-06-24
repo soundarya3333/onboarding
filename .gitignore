@@ -4,3 +4,5 @@ __pycache__/
 .env
 reports/
 *.pdf
+venv/
+.pytest_cache/
